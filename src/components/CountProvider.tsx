@@ -9,16 +9,16 @@ import {
   type ReactNode,
 } from "react";
 
-const TOTAL = 3_000_000;
+const TOTAL = 5_000_000;
 // The value the live counter shows at REFERENCE_DATE. The simulation continues
 // this exact number so nothing jumps on deploy, then ramps to TOTAL at launch.
-const SIMULATED_BASE = 1_942_255;
+const SIMULATED_BASE = 2_582_987;
 // Real DB total (BASE_COUNT + counted signups) the app reports at REFERENCE_DATE.
 // Signups beyond this are added on top of the simulation, so the visible number
 // grows with real signups globally — consistent for every visitor.
-const ANCHOR_REAL_COUNT = 72_026;
-const REFERENCE_DATE = new Date("2026-07-24T00:00:00").getTime();
-const LAUNCH_DATE = new Date("2026-10-01T00:00:00").getTime();
+const ANCHOR_REAL_COUNT = 74_105;
+const REFERENCE_DATE = new Date("2026-09-03T15:52:00").getTime();
+const LAUNCH_DATE = new Date("2027-01-01T00:00:00").getTime();
 const RATE = (TOTAL - SIMULATED_BASE) / (LAUNCH_DATE - REFERENCE_DATE);
 const TICK_INTERVAL = 1_000;
 
