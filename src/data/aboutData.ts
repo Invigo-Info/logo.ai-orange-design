@@ -80,9 +80,9 @@ export const milestones: Milestone[] = [
       "Opened to 5,000 early testers. Iterated on feedback across 100,000+ generated logos.",
   },
   {
-    date: "Jan 2027",
+    date: "Mar 2027",
     title: "Public Launch",
     description:
-      "Logo.ai opens to the world — free for the first 5,000,000 users.",
+      "Logo.ai opens to the world — free for the first 10,000,000 users.",
   },
 ];

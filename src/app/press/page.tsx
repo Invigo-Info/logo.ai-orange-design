@@ -17,7 +17,7 @@ const PRESS_NAV_LINKS = [
 export const metadata: Metadata = {
   title: "Press & Media — Logo.ai | AI-Powered Logo Generator",
   description:
-    "Logo.ai press resources, media inquiries, and brand assets. Get the latest news about the AI logo generator launching January 2027 with 5,000,000 free logos.",
+    "Logo.ai press resources, media inquiries, and brand assets. Get the latest news about the AI logo generator launching March 2027 with 10,000,000 free logos.",
   alternates: {
     canonical: "/press",
   },

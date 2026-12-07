@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import EmailBar from "./EmailBar";
 import { useCount } from "./CountProvider";
 
-const TOTAL = 5_000_000;
-const COUNTDOWN_END = new Date("2027-01-01T00:00:00").getTime();
+const TOTAL = 10_000_000;
+const COUNTDOWN_END = new Date("2027-03-01T00:00:00").getTime();
 
 export default function Hero() {
   const { count, setCount } = useCount();
@@ -68,7 +68,7 @@ export default function Hero() {
 
         {/* Subhead */}
         <p className="text-[1.12rem] text-cream-55 leading-[1.7] max-w-[500px] mb-11 text-center opacity-0 animate-rise-3">
-          Free logo for the first 5,000,000 users. Join now to secure yours at
+          Free logo for the first 10,000,000 users. Join now to secure yours at
           launch.
           {/* Original, professional AI-generated logos.
           <br />
@@ -102,7 +102,7 @@ export default function Hero() {
           {/* Claimed count */}
           <p className="text-[0.78rem] text-cream-35 font-medium">
             <strong className="text-cream-55">{count.toLocaleString()}</strong>{" "}
-            of 5,000,000 free logos secured
+            of 10,000,000 free logos secured
           </p>
         </div>
       </div>
