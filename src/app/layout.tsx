@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.logo.ai"),
   title: "Best AI Logo Generator — Logo.ai",
   description:
-    "Create a custom logo in 60 seconds. Secure your free logo at launch — first 5,000,000 users only. Join the waitlist now.",
+    "Create a custom logo in 60 seconds. Secure your free logo at launch — first 10,000,000 users only. Join the waitlist now.",
   applicationName: "Logo.ai",
   alternates: {
     canonical: "/",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     siteName: "Logo.ai",
     title: "Best AI Logo Generator — Logo.ai",
     description:
-      "Create a custom logo in 60 seconds. Secure your free logo at launch — first 5,000,000 users only. Join the waitlist now.",
+      "Create a custom logo in 60 seconds. Secure your free logo at launch — first 10,000,000 users only. Join the waitlist now.",
     url: "https://www.logo.ai",
   },
 };
